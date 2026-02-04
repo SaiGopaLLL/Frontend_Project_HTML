@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frontend Skill Showcase Project</title>
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>🌐 Frontend Developer Portfolio</h1>
+        <p>Showcasing All HTML Concepts in One Complete Project</p>
+
+        <!-- NAVIGATION -->
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#table">Education</a> |
+            <a href="#media">Media</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>👨‍💻 About Me</h2>
+
+            <article>
+                <p>
+                    Hello! I am a passionate <strong>Frontend Developer</strong> skilled in building
+                    responsive and interactive websites using HTML, CSS, and JavaScript.
+                </p>
+
+                <p>
+                    This project is created to demonstrate my understanding of
+                    <mark>all major HTML elements</mark>.
+                </p>
+            </article>
+
+            <!-- IMAGE -->
+            <figure>
+                <img src="https://via.placeholder.com/400x200" alt="Portfolio Banner">
+                <figcaption>Sample Portfolio Banner Image</figcaption>
+            </figure>
+        </section>
+
+        <hr>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2>🚀 Skills</h2>
+
+            <!-- LISTS -->
+            <h3>Frontend Technologies:</h3>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>React Basics</li>
+            </ul>
+
+            <h3>Other Skills:</h3>
+            <ol>
+                <li>Responsive Design</li>
+                <li>UI Development</li>
+                <li>Web Accessibility</li>
+            </ol>
+
+            <!-- PROGRESS -->
+            <h3>Skill Level:</h3>
+            <label>HTML:</label>
+            <progress value="95" max="100"></progress><br>
+
+            <label>CSS:</label>
+            <progress value="85" max="100"></progress><br>
+
+            <label>JavaScript:</label>
+            <progress value="75" max="100"></progress>
+        </section>
+
+        <hr>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>📂 My Projects</h2>
+
+            <!-- DETAILS + SUMMARY -->
+            <details>
+                <summary>Project 1: Student Interaction Platform</summary>
+                <p>
+                    A secure web-based faculty-student communication system with login and messaging.
+                </p>
+            </details>
+
+            <details>
+                <summary>Project 2: E-Commerce Landing Page</summary>
+                <p>
+                    A responsive online shopping homepage built using HTML and CSS.
+                </p>
+            </details>
+        </section>
+
+        <hr>
+
+        <!-- TABLE SECTION -->
+        <section id="table">
+            <h2>🎓 Education Details</h2>
+
+            <table border="1" cellpadding="10">
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                        <th>Percentage</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>B.Tech (CSE)</td>
+                        <td>University College</td>
+                        <td>2022 - 2026</td>
+                        <td>80%</td>
+                    </tr>
+
+                    <tr>
+                        <td>Intermediate</td>
+                        <td>Junior College</td>
+                        <td>2020 - 2022</td>
+                        <td>90%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- MEDIA SECTION -->
+        <section id="media">
+            <h2>🎥 Media Showcase</h2>
+
+            <!-- VIDEO -->
+            <h3>Intro Video:</h3>
+            <video width="400" controls>
+                <source src="sample-video.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <!-- AUDIO -->
+            <h3>Background Music:</h3>
+            <audio controls>
+                <source src="sample-audio.mp3" type="audio/mp3">
+                Your browser does not support audio.
+            </audio>
+        </section>
+
+        <hr>
+
+        <!-- IFRAME SECTION -->
+        <section>
+            <h2>📍 Location</h2>
+            <p>Embedded Google Map:</p>
+
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3815.397983"
+                width="600"
+                height="300"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </section>
+
+        <hr>
+
+        <!-- CONTACT FORM -->
+        <section id="contact">
+            <h2>📩 Contact Me</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Send a Message</legend>
+
+                    <label>Full Name:</label><br>
+                    <input type="text" placeholder="Enter your name" required><br><br>
+
+                    <label>Email:</label><br>
+                    <input type="email" placeholder="Enter your email" required><br><br>
+
+                    <label>Password:</label><br>
+                    <input type="password" required><br><br>
+
+                    <label>Gender:</label><br>
+                    <input type="radio" name="gender"> Male
+                    <input type="radio" name="gender"> Female<br><br>
+
+                    <label>Skills:</label><br>
+                    <input type="checkbox"> HTML
+                    <input type="checkbox"> CSS
+                    <input type="checkbox"> JavaScript<br><br>
+
+                    <label>Choose City:</label><br>
+                    <select>
+                        <option>Hyderabad</option>
+                        <option>Rajahmundry</option>
+                        <option>Bangalore</option>
+                    </select><br><br>
+
+                    <label>Message:</label><br>
+                    <textarea rows="5" cols="40"></textarea><br><br>
+
+                    <button type="submit">Submit</button>
+                    <button type="reset">Clear</button>
+                </fieldset>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Frontend Developer Portfolio | Built with ❤️ using HTML5</p>
+
+        <a href="#">Back to Top</a>
+    </footer>
+
+</body>
+</html>
